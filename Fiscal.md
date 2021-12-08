@@ -29,3 +29,13 @@ _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOT
 ### Mercadorias Tributadas
 
 ### Mercadorias ST
+
+# Lançamento de Entrada
+[Fiscal > Documento Fiscal de Terceiro > Lançamento de Entrada](https://microworkcloud.com.br/DocumentoEntrada/Index?idRotina=532)
+
+***
+
+## Entrada de Veículos Novos
+
+***
+## Entrada de Rack
