@@ -11,7 +11,7 @@ Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após
 
 ## Integração de XML de Veículos
 
-_Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**_
+_Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA.**_
 
 ***
 
@@ -34,6 +34,25 @@ _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOT
 ***
 
 ## Entrada de Veículos Novos
+
+_O XML já deverá estar integrado para realizar a entrada.
+Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
+
+Selecione a empresa desejada.
+
+Clique em `Inserir`
+
+Em `Origem do documento` selecione **VEÍCULOS**
+
+Em `Natureza de operação` Insira **11 - COMPRA DE VEÍCULOS 0KM**
+
+Em `Tipo de movimento` Selecione **1 - COMPRA**
+
+Em `Chave de acesso do documento fiscal eletrônico` clique no ícone da lupa, e consulte e selecione o XML.
+
+Para finalizar clique em `Salvar`
+
+OBS: _Nessa rotina não é comum ocorrer erros_
 
 ***
 ## Entrada de Rack
