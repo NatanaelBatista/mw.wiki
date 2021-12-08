@@ -11,8 +11,6 @@ Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após
 
 ## Integração de XML de Veículos
 
-_Atualmente a integração de XML de veículos é realizada e acompanhada pelo setor de T.I_
-
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**_
 
 ***
