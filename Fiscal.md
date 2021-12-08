@@ -35,7 +35,7 @@ _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOT
 
 ## Entrada de Veículos Novos
 
-_O XML já deverá estar integrado para realizar a entrada.
+_O XML já deverá estar integrado com a origem **VEÍCULOS** para realizar a entrada.
 Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
 
 Selecione a empresa desejada.
@@ -48,7 +48,7 @@ Em `Natureza de operação` Insira **11 - COMPRA DE VEÍCULOS 0KM**
 
 Em `Tipo de movimento` Selecione **1 - COMPRA**
 
-Em `Chave de acesso do documento fiscal eletrônico` clique no ícone da lupa, e consulte e selecione o XML.
+Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
 Para finalizar clique em `Salvar`
 
