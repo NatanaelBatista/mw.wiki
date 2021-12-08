@@ -1,6 +1,31 @@
-# Integração de XML de Veículos
-
-# Integração de XML de Mercadorias para Revenda
-
+# Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
+Com todos os acessos previamente liberados, selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`, irá ser feita uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora).
+
+Use os filtros para auxiliar na consulta ou seleção dos XML's.
+
+Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**
+
+***
+
+## Integração de XML de Veículos
+
+_Atualmente a integração de XML de veículos é realizada e acompanhada pelo setor de T.I_
+
+_Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**_
+
+***
+
+## Integração de XML de Mercadorias para Revenda
+
+### Mecadorias da Fábrica
+
+### Mercadorias de Fornecedor Terceiro
+
+***
+## Integração de XML de Mercadorias para consumo
+
+### Mercadorias Tributadas
+
+### Mercadorias ST
