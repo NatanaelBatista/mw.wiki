@@ -45,7 +45,7 @@ _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LO
 
 ## Entrada de Veículos Novos
 
-_O XML já deverá estar integrado com a origem **VEÍCULOS** para realizar a entrada.
+_O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
 
 Selecione a empresa desejada.
@@ -67,7 +67,7 @@ OBS: _Nessa rotina não é comum ocorrer erros_
 ***
 ## Entrada de Rack
 
-_O XML já deverá estar integrado com a origem **VEÍCULOS** para realizar a entrada.
+_O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
 
 Selecione a empresa desejada.
