@@ -1,4 +1,3 @@
-![imagem](https://github.com/NatanaelBatista/mw/blob/master/fiscal/fiscal-integracao-xml.JPG)
 # Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
