@@ -36,7 +36,7 @@ _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOT
 ## Entrada de Veículos Novos
 
 _O XML já deverá estar integrado com a origem **VEÍCULOS** para realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
+Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
 
 Selecione a empresa desejada.
 
