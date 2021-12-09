@@ -13,6 +13,10 @@ Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
 
+Com os XML's válidos, selecione e clique em `Integrar`
+
+Use os filtros para auxiliar na consulta ou seleção dos XML's.
+
 ***
 
 ## Integração de XML de Rack
