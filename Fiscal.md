@@ -29,7 +29,7 @@ Use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
 
-Após o integração, a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-xml-de-rack)
+Após o integração, a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack)
 
 ***
 
