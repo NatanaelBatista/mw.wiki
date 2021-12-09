@@ -76,7 +76,7 @@ OBS: _Nessa rotina não é comum ocorrer erros_
 ## Entrada de XML de Rack
 
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
+Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack)
 
 Selecione a empresa desejada.
 
