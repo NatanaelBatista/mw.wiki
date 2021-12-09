@@ -3,7 +3,7 @@
 
 Com todos os acessos previamente liberados, selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`, irá ser feita uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora).
 
-Use os filtros para auxiliar na consulta ou seleção dos XML's.
+Use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**
 
@@ -13,10 +13,11 @@ Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
 
-Com os XML's válidos, selecione e clique em `Integrar`
+Use os filtros para auxiliar na consulta e seleção dos XML's.
 
-Use os filtros para auxiliar na consulta ou seleção dos XML's.
+Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
 
+Após o integração a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de Veículos Novos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-ve%C3%ADculos-novos).
 ***
 
 ## Integração de XML de Rack
@@ -68,7 +69,7 @@ OBS: _Nessa rotina não é comum ocorrer erros_
 ## Entrada de Rack
 
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
+Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
 
 Selecione a empresa desejada.
 
