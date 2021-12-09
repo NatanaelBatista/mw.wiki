@@ -17,12 +17,19 @@ Use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
 
-Após o integração a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de Veículos Novos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-ve%C3%ADculos-novos).
+Após o integração, a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de XML de Veículos Novos](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-ve%C3%ADculos-novos).
+
 ***
 
 ## Integração de XML de Rack
 
 _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
+
+Use os filtros para auxiliar na consulta e seleção dos XML's.
+
+Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
+
+Após o integração, a próxima etapa será realizar a entrada do XML, saiba mais em [Entrada de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-rack)
 
 ***
 
