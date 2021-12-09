@@ -11,7 +11,13 @@ Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após
 
 ## Integração de XML de Veículos
 
-_Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA.**_
+_Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
+
+***
+
+## Integração de XML de Rack
+
+_Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
 
 ***
 
@@ -46,7 +52,7 @@ Em `Origem do documento` selecione **VEÍCULOS**
 
 Em `Natureza de operação` Insira **11 - COMPRA DE VEÍCULOS 0KM**
 
-Em `Tipo de movimento` Selecione **1 - COMPRA**
+Em `Tipo de movimento` selecione **1 - COMPRA**
 
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
@@ -56,3 +62,22 @@ OBS: _Nessa rotina não é comum ocorrer erros_
 
 ***
 ## Entrada de Rack
+
+_O XML já deverá estar integrado com a origem **VEÍCULOS** para realizar a entrada.
+Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
+
+Selecione a empresa desejada.
+
+Clique em `Inserir`
+
+Em `Origem do documento` selecione **OUTROS**
+
+Em `Natureza de operação` Insira **5 - ENTRADA DE VASILHAME OU SACARIA**
+
+Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
+
+Em `Observações Fiscais` insira **"Embalagens retornarão ao remetente acobertado por via adicional conforme CONVÊNIO ICMS 88/91."**
+
+Para finalizar clique em `Salvar`
+
+OBS: _Nessa rotina não é comum ocorrer erros_
