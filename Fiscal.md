@@ -51,7 +51,7 @@ Após o integração, a próxima etapa será realizar a entrada do XML, saiba ma
 
 ***
 
-## Entrada de Veículos Novos
+## Entrada de XML de Veículos Novos
 
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
@@ -73,7 +73,7 @@ Para finalizar clique em `Salvar`
 OBS: _Nessa rotina não é comum ocorrer erros_
 
 ***
-## Entrada de Rack
+## Entrada de XML de Rack
 
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#integra%C3%A7%C3%A3o-de-xml-de-rack).
