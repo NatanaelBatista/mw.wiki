@@ -1,7 +1,7 @@
 # Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
-[Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Geral#xml)
+[Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncia#xml)
 
 ## Consulta de XML
 
