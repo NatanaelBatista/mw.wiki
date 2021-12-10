@@ -75,10 +75,36 @@ Com os XML's válidos selecionados clique em Integrar (somente XML's válidos po
 
 ### Mercadorias de Fornecedor Terceiro
 
+Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxiliar na consulta e seleção dos XML's.
+
+Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
+
 ***
 ## Integração de XML de Mercadorias para consumo
 
+XML de mercadorias para consumo possuem a `Origem do Documento` **CONSUMO** são categorizadas em **Mercadorias Tributadas**, **Mercadorias ST(Substituição Tributária)** e **Combustível**.
+
+Para ser integrado, cada XML de mercadorias precisa ter sua mercadoria vinculada a uma mercadoria no Cloud, existe uma mercadoria genérica no Cloud para cada categoria.
+
+Mercadorias Tributadas: **CONS.TRIBUTADO**
+
+Mercadorias ST: **CONS.SUBSTITUTO**
+
+Combustível: **CONS.COMBUSTIVEL**
+
+_A mesma nota fiscal pode possuir **Mercadorias Tributadas** e **Mercadorias ST**. No entanto não pode haver na mesma nota fiscal **Mercadorias para Consumo** e **Mercadorias para Revenda**._
+
 ### Mercadorias Tributadas
+
+Na aba Arquivos XML Disponíveis para Integração use os filtros para auxiliar na consulta e seleção dos XML's.
+
+A mercadoria é definida como **Tributada** de acordo com o código CST.
+
+Códigos CST de mercadorias tributadas: 000/020/040/101/102/103/201/202/203.
+
+Se o CST da mercadoria corresponder ao CST listado anteriormente, defina a `Mercadoria` como **CONS.SUBSTITUTO**.
+
+Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 ### Mercadorias ST
 
