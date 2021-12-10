@@ -43,7 +43,7 @@ O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
 
-Use os filtros para auxiliar na consulta e seleção dos XML's.
+Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
@@ -55,7 +55,7 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 
 _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
 
-Use os filtros para auxiliar na consulta e seleção dos XML's.
+Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
@@ -66,6 +66,12 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 ## Integração de XML de Mercadorias para Revenda
 
 ### Mecadorias da Fábrica
+
+_Os XML's de mercadorias da fábrica são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DO BRASIL**._
+
+Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxiliar na consulta e seleção dos XML's.
+
+Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 ### Mercadorias de Fornecedor Terceiro
 
