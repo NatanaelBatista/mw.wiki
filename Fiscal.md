@@ -1,11 +1,15 @@
 # Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
-Com todos os acessos previamente liberados, selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`, irá ser feita uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora).
+## Consulta de XML
+
+### Consultar na SEFAZ
+
+Selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`, irá ser feita uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora).
 
 Use os filtros para auxiliar na consulta e seleção dos XML's.
 
-Selecione os XML's desejados e clique em `Download SEFAZ` para prosseguir. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**
+Selecione os XML's desejados e clique em `Download SEFAZ`. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**.
 
 ***
 
@@ -15,7 +19,7 @@ _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOT
 
 Use os filtros para auxiliar na consulta e seleção dos XML's.
 
-Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
+Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que o veículo chegar na concessionária, saiba mais em [Entrada de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#entrada-de-xml-de-ve%C3%ADculos)
 
@@ -27,7 +31,7 @@ _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LO
 
 Use os filtros para auxiliar na consulta e seleção dos XML's.
 
-Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero)
+Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que o rack chegar na concessionária, saiba mais em [Entrada de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal#entrada-de-xml-de-rack)
 
@@ -54,23 +58,23 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 ## Entrada de XML de Veículos
 
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos).
+Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos)
 
 Selecione a empresa desejada.
 
-Clique em `Inserir`
+Clique em `Inserir`.
 
-Em `Origem do documento` selecione **VEÍCULOS**
+Em `Origem do documento` selecione **VEÍCULOS**.
 
-Em `Natureza de operação` Insira **11 - COMPRA DE VEÍCULOS 0KM**
+Em `Natureza de operação` Insira **11 - COMPRA DE VEÍCULOS 0KM**.
 
-Em `Tipo de movimento` selecione **1 - COMPRA**
+Em `Tipo de movimento` selecione **1 - COMPRA**.
 
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
-Para finalizar clique em `Salvar`
+Para finalizar clique em `Salvar`.
 
-OBS: _Nessa rotina não é comum ocorrer erros_
+OBS: _Nessa rotina não é comum ocorrer erros_.
 
 ***
 ## Entrada de XML de Rack
@@ -80,16 +84,16 @@ Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](h
 
 Selecione a empresa desejada.
 
-Clique em `Inserir`
+Clique em `Inserir`.
 
-Em `Origem do documento` selecione **OUTROS**
+Em `Origem do documento` selecione **OUTROS**.
 
-Em `Natureza de operação` Insira **5 - ENTRADA DE VASILHAME OU SACARIA**
+Em `Natureza de operação` Insira **5 - ENTRADA DE VASILHAME OU SACARIA**.
 
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
-Em `Observações Fiscais` insira **"Embalagens retornarão ao remetente acobertado por via adicional conforme CONVÊNIO ICMS 88/91."**
+Em `Observações Fiscais` insira **"Embalagens retornarão ao remetente acobertado por via adicional conforme CONVÊNIO ICMS 88/91."**.
 
-Para finalizar clique em `Salvar`
+Para finalizar clique em `Salvar`.
 
-OBS: _Nessa rotina não é comum ocorrer erros_
+OBS: _Nessa rotina não é comum ocorrer erros_.
