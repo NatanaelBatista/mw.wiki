@@ -100,13 +100,23 @@ Na aba Arquivos XML Disponíveis para Integração use os filtros para auxiliar 
 
 A mercadoria é definida como **Tributada** de acordo com o código CST.
 
-Códigos CST de mercadorias tributadas: 000/020/040/101/102/103/201/202/203.
+Códigos CST de **Mercadorias Tributadas**: 000/020/040/101/102/103/201/202/203.
 
-Se o CST da mercadoria corresponder ao CST listado anteriormente, defina a `Mercadoria` como **CONS.SUBSTITUTO**.
+Se o CST da mercadoria corresponder ao CST listado anteriormente, defina a `Mercadoria` como **CONS.TRIBUTADO**.
 
 Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 ### Mercadorias ST
+
+Na aba Arquivos XML Disponíveis para Integração use os filtros para auxiliar na consulta e seleção dos XML's.
+
+A mercadoria é definida como ST de acordo com o código CST.
+
+Códigos CST de **Mercadorias ST**: 010/060/500.
+
+Se o CST da mercadoria corresponder ao CST listado anteriormente, defina a `Mercadoria` como **CONS.SUBSTITUTO**.
+
+Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 # Lançamento de Entrada
 [Fiscal > Documento Fiscal de Terceiro > Lançamento de Entrada](https://microworkcloud.com.br/DocumentoEntrada/Index?idRotina=532)
