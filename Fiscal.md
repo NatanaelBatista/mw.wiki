@@ -182,6 +182,8 @@ OBS: _Nessa rotina não é comum ocorrer erros_.
 _O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-revenda)
 
+### Mercadorias da Fábrica
+
 Selecione a empresa desejada.
 
 Clique em `Inserir`.
@@ -191,6 +193,22 @@ Em `Origem do documento` selecione **MERCADORIAS**.
 Em `Natureza de operação` Insira **10 - COMPRA DE MERCADORIA PARA REVENDA**.
 
 Em `Tipo de movimento` selecione **2 - COMPRA DA FÁBRICA**.
+
+Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
+
+Para finalizar clique em `Salvar`.
+
+### Mercadorias de Outro Fornecedor
+
+Selecione a empresa desejada.
+
+Clique em `Inserir`.
+
+Em `Origem do documento` selecione **MERCADORIAS**.
+
+Em `Natureza de operação` Insira **10 - COMPRA DE MERCADORIA PARA REVENDA**.
+
+Em `Tipo de movimento` selecione **3 - COMPRA DE OUTRO FORNECEDOR**.
 
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
