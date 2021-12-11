@@ -217,3 +217,18 @@ Para finalizar clique em `Salvar`.
 ***
 
 ## Entrada de XML de Mercadorias para Consumo
+
+_O XML já deverá estar integrado para que seja possível realizar a entrada.
+Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-consumo)
+
+Selecione a empresa desejada.
+
+Clique em `Inserir`.
+
+Em `Origem do documento` selecione **CONSUMO**.
+
+Em `Natureza de operação` Insira **29 - COMPRA DE MATERIAL PARA USO E CONSUMO**.
+
+Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
+
+Para finalizar clique em `Salvar`.
