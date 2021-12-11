@@ -232,3 +232,49 @@ Em `Natureza de operação` Insira **29 - COMPRA DE MATERIAL PARA USO E CONSUMO*
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
 Para finalizar clique em `Salvar`.
+
+***
+
+# Natureza de Operação
+
+[Fiscal > Configurações > Natureza de Operação](https://microworkcloud.com.br/NaturezaOperacao/Index?idRotina=914)
+
+O que é Natureza da Operação? A Natureza da Operação é um campo em que é descrito o que vai ser feito com o produto, ou seja, a operação da nota fiscal. Por exemplo: Se foi feita uma venda de produto, a natureza da operação consequentemente será Venda, já se foi feita devolução de produto, a Natureza será Devolução de Mercadoria.
+
+## COMPRA DE VEÍCULOS 0KM
+
+### Contribuinte
+
+`Tributação` **VEÍCULOS 0KM - SUBST. TRIB.**
+
+`Tipo de Participante` **CONTRIBUINTE** **PRODUTOR RURAL CONTRIBUINTE**.
+
+`Código CST` **60 - ICMS COBRADO ANTERIORMENTE POR ST**.
+
+`CFOP` **1403 - COMPRA PARA COMERCIALIZAÇÃO EM OPERAÇÃO COM MERCADORIA SUJEITA AO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA**.
+
+`Alíquota do ICMS %`
+
+`Alíquota do FCP %`
+
+`Redução do ICMS %`
+
+`Redução do ICMS`
+
+`Compõe a base de cálculo do ICMS`
+
+`Motivo da desoneração`
+
+`Alíquota do ICMS desonerado %`
+
+`Não deduzir ICMS Desonerado no total do Documento Fiscal`
+
+`Calcular ICMS Desonerado aplicando-se a regra de importo por dentro`
+
+`Código do Benefício`
+
+`Calcular diferencial de alíquota do ICMS na entrada interestadual`
+
+`Calcular Imposto por Dentro`
+
+`Gerar valores referente ao ICMS ST e FCP ST cobrado anteriormente por substituição tributária`
