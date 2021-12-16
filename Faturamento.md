@@ -12,6 +12,8 @@
 
 `Versão XML` Versão do XML. [Saiba mais sobre XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
+`Data de emissão` Data de emissão do MDF-e.
+
 ***
 
 # Referências
