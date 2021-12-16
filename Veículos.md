@@ -4,7 +4,7 @@
 
 ## Ficha do Veículo
 
-`Situação` Define a situação do veículo no estoque.
+`Situação` Define a [situação](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#situa%C3%A7%C3%A3o) do veículo no estoque.
 
 ***
 
