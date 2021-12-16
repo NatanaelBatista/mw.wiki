@@ -44,6 +44,8 @@
 
 `Tara(Kg)` Peso do veículo (vazio).
 
+***
+
 ## Tipo de Carroceria
 
 ### ABERTA
@@ -69,3 +71,13 @@
 ### NÃO APLICÁVEL
 
 > Veículo não possui carroceria
+
+***
+
+## Tipo do Transportador
+
+### ETC - EMPRESA DE TRANSPORTE RODOVIÁRIO DE CARGAS
+
+### TAC - TRANSPORTADOR AUTÔNOMO DE CARGAS
+
+### CTC - COOPERATIVA DE TRANSPORTE RODOVIÁRIO DE CARGAS
