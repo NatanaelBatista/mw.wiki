@@ -6,7 +6,6 @@
 
 `Situação` Define a situação do veículo no estoque.
 
-
 ***
 
 # Referências
@@ -20,6 +19,8 @@
 ### USADO
 
 > Veículo usado e imobilizado
+
+***
 
 ## Situação
 
@@ -40,7 +41,7 @@
 
 > Veículo que anteriormente estava com a situação [VENDIDO](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#vendido), porém foi feita a devolução da venda
 
-Natureza(s) de operação utilizada(s):
+Naturezas de operação utilizadas:
 
 [DEVOLUÇÃO DE VENDA DE VEÍCULOS 0KM](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
 
@@ -58,9 +59,11 @@ Natureza(s) de operação utilizada(s):
 
 ### IMOBILIZADO
 
-> Veículo na 
+> Veículo que encontra-se em pátio e é destinado a ativo imobilizado
 
-### LOJA (Motocicleta no pátio)
+### LOJA
+
+> Motocicleta encontra-se no pátio
 
 ### LOJA ENTREGA FUTURA
 
@@ -78,7 +81,9 @@ Natureza(s) de operação utilizada(s):
 
 ### TRANSFERIDO IMOBILIZADO
 
-### TRÂNSITO (Motocicleta em trâsito)
+### TRÂNSITO
+
+> Motocicleta em trâsito
 
 ### TRÂNSITO ENTREGA FUTURA
 
@@ -94,12 +99,90 @@ Natureza(s) de operação utilizada(s):
 
 > Veículo que encontrava-se em pátio e foi faturado
 
-Natureza(s) de operação utilizada(s):
+Movimentações:
 
-[VENDA DE VEÍCULOS 0 KM](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+* DEVOLUÇÃO VENDA
 
-[VENDA DE VEÍCULO USADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+* EXPEDIÇÃO
 
-[VENDA DE ATIVO IMOBILIZADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+Naturezas de operação utilizadas:
 
-[REMESSA - ENTREGA FUTURA](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+* [VENDA DE VEÍCULOS 0 KM](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+* [VENDA DE VEÍCULO USADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+* [VENDA DE ATIVO IMOBILIZADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+* [REMESSA - ENTREGA FUTURA](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+***
+
+## Movimentação
+
+### COMPRA
+
+### DEVOLUÇÃO VENDA
+
+### ENTRADA DEMONSTRAÇÃO
+
+### RETORNO DEMONSTRAÇÃO
+
+### ENTRADA CONSIGNADO
+
+### RETORNO CONSIGNAÇÃO
+
+### VENDA
+
+### VENDA ENTREGA FUTURA
+
+### REMESSA ENTREGA FUTURA
+
+### DEVOLUÇÃO COMPRA
+
+### DEVOLUÇÃO DEMONSTRAÇÃO
+
+### SAÍDA DEMONSTRAÇÃO
+
+### SAÍDA CONSIGNAÇÃO
+
+### DEVOLUÇÃO CONSIGNADO
+
+### VENDA CONSIGNADO
+
+### SAÍDA IMOBILIZADO
+
+### CANCELAMENTO
+
+### SAÍDA TRANSFERÊNCIA
+
+### REABERTURA
+
+### EXPEDIÇÃO
+
+### VENDA IMOBILIZADO
+
+### SAÍDA DEMONSTRAÇÃO CONSIGNADO
+
+### VENDA INTERMEDIADO
+
+### SAÍDA TRANSFERÊNCIA IMOBILIZADO
+
+### ENTRADA TRANSFERÊNCIA IMOBILIZADO
+
+### BAIXA PERDA/ROUBO
+
+### SAÍDA PARA INDUSTRIALIZAÇÃO
+
+### SAÍDA PARA INDUSTRIALIZAÇÃO SIMBÓLICA
+
+### RETORNO INDUSTRIALIZAÇÃO
+
+### RETORNO INDUSTRIALIZAÇÃO SIMBÓLICA
+
+### SAÍDA PARA DEPÓSITO FECHADO
+
+### ENTRADA DEPÓSITO FECHADO
+
+### DEVOLUÇÃO DEPÓSITO FECHADO
+
+### RETORNO DEPÓSITO FECHADO
