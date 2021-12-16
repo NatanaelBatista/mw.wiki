@@ -4,7 +4,11 @@
 
 ## Ficha do Veículo
 
+`Nº Ficha` Código que identifica a ficha do veículo
+
 `Situação` Define a [situação](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#situa%C3%A7%C3%A3o) do veículo no estoque.
+
+`Estado` Define o 
 
 ***
 
