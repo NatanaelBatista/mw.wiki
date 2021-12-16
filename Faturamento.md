@@ -2,6 +2,8 @@
 
 [Faturamento > Documentos Fiscais > MDF-e](https://microworkcloud.com.br/MDFe/Index?idRotina=2611)
 
+> MDF-e, ou Manifesto Eletrônico de Documentos Fiscais é um documento emitido e armazenado eletronicamente, para vincular documentos fiscais transportados na carga, como o NF-e (Nota Fiscal Eletrônica) e o CT-e (Conhecimento de Transporte Eletrônico).
+
 ***
 
 # Referências
