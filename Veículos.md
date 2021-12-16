@@ -47,7 +47,14 @@
 * VENDA INTERMEDIADO
 ### VENDIDO
 
-Veículo que encontrava-se em pátio e foi faturado
+> Veículo que encontrava-se em pátio e foi faturado
 
-Naturezas de operação utilizadas
+Natureza(s) de operação utilizada(s):
 
+[VENDA DE VEÍCULOS 0 KM](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+[VENDA DE VEÍCULO USADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+[VENDA DE ATIVO IMOBILIZADO](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+[REMESSA - ENTREGA FUTURA](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
