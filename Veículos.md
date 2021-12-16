@@ -13,13 +13,20 @@
 
 ## Estado
 
-* NOVO (Veículo novo)
-* USADO (Veículo usado e imobilizado)
+### NOVO
+
+> Veículo novo
+
+### USADO
+
+> Veículo usado e imobilizado
 
 ## Situação
 
 
 ### CANCELADO
+
+> Ficha cancelada
 
 ### CANCELADO INTERMEDIADO
 
@@ -30,6 +37,8 @@
 ### DEPÓSITO FECHADO
 
 ### DEVOLVIDO
+
+> Veículo que anteriormente estava com a situação 
 
 ### EM CONSIGNAÇÃO
 
