@@ -4,6 +4,14 @@
 
 > MDF-e, ou Manifesto Eletrônico de Documentos Fiscais é um documento emitido e armazenado eletronicamente, para vincular documentos fiscais transportados na carga, como o NF-e (Nota Fiscal Eletrônica) e o CT-e (Conhecimento de Transporte Eletrônico).
 
+`Situação` Situação do MDF-e.
+
+`Chave de acesso` Chave de acesso do MDF-e.
+
+`Número` Número do do MDF-e.
+
+`Versão XML` Versão do XML. 
+
 ***
 
 # Referências
