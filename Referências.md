@@ -67,7 +67,7 @@ Fonte: [https://enotas.com.br/blog/o-que-e-arquivo-xml-da-nfe/](https://enotas.c
 
 ***
 
-# O QUE É CST?
+# CST?
 
 Código de Situação Tributária é um código de três dígitos que determina a tributação (referente ao ICMS) do produto, onde são classificados, unindo 1 dígito da tabela A com 2 dígitos da tabela B:
 
