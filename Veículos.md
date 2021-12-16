@@ -268,3 +268,4 @@ O ano de fabricação do carro é representado por letras, de A (1980) a Y (2000
 
 Curiosidade: as letras I, O e Q não são utilizadas no número do Chassi por serem parecidas com os números 1 e 0.
 
+Fonte: [https://autopapo.uol.com.br/noticia/numero-do-chassi-o-que-e-consulta/](https://autopapo.uol.com.br/noticia/numero-do-chassi-o-que-e-consulta/)
