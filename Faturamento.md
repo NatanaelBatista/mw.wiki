@@ -10,7 +10,7 @@
 
 `Número` Número do do MDF-e.
 
-`Versão XML` Versão do XML. 
+`Versão XML` Versão do XML. [Saiba mais sobre XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
 ***
 
