@@ -101,9 +101,9 @@ Naturezas de operação utilizadas:
 
 Movimentações:
 
-* DEVOLUÇÃO VENDA
+* [DEVOLUÇÃO VENDA](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#devolu%C3%87%C3%83o-venda)
 
-* EXPEDIÇÃO
+* [EXPEDIÇÃO](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#expedi%C3%87%C3%83o)
 
 Naturezas de operação utilizadas:
 
