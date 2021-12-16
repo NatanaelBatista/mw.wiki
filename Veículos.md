@@ -1,1 +1,53 @@
-# Cadastro de Modelo de Veículo
+# Estoque
+
+[Veículos > Estoque > Movimentação](https://microworkcloud.com.br/VeiculoEstoque/Index)
+
+## Ficha do Veículo
+
+`Situação` Define a situação do veículo no estoque.
+
+
+***
+
+# Referências
+
+## Estado
+
+* NOVO (Veículo novo)
+* USADO (Veículo usado e imobilizado)
+
+## Situação
+
+* CANCELADO
+* CANCELADO INTERMEDIADO
+* CONSIGNADO
+* DEMONSTRAÇÃO
+* DEPÓSITO FECHADO
+* DEVOLVIDO
+* EM CONSIGNAÇÃO
+* EM DEMONSTRAÇÃO
+* EM DEMONSTRAÇÃO CONSIGNADO
+* EM DEPÓSITO FECHADO
+* EM INDUSTRIALIZAÇÃO
+* IMOBILIZADO
+* LOJA (Motocicleta no pátio)
+* LOJA ENTREGA FUTURA
+* LOJA INTERMEDIADO
+* PERDIDO ROUBADO
+* PREVISTO
+* PREVISTO INTERMEDIADO
+* RECLASSIFICADO
+* TRANSFERIDO
+* TRANSFERIDO IMOBILIZADO
+* TRÂNSITO (Motocicleta em trâsito)
+* TRÂNSITO ENTREGA FUTURA
+* TRÂNSITO IMOBILIZADO
+* TRÂNSITO INTERMEDIADO
+* VENDA CONSIGNADO
+* VENDA INTERMEDIADO
+### VENDIDO
+
+Veículo que encontrava-se em pátio e foi faturado
+
+Naturezas de operação utilizadas
+
