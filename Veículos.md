@@ -92,7 +92,7 @@ Natureza(s) de operação utilizada(s):
 
 ### VENDIDO
 
-> Veículo que encontrava-se com a situação e foi faturado
+> Veículo que encontrava-se em pátio e foi faturado
 
 Natureza(s) de operação utilizada(s):
 
