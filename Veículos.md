@@ -24,7 +24,7 @@
 
 `Este modelo não possui características de veículo (tag veicProd na NF-e)`
 
-`Chassi`
+`Chassi` Código identificador do veículo. .
 
 `Condição do chassi`
 
