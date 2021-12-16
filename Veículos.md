@@ -159,6 +159,8 @@ Naturezas de operação utilizadas:
 
 ### EXPEDIÇÃO
 
+> Autorização de entrega do veículo ao cliente mediante quitação total
+
 ### VENDA IMOBILIZADO
 
 ### SAÍDA DEMONSTRAÇÃO CONSIGNADO
