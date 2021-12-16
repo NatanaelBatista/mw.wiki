@@ -250,10 +250,15 @@ Por fim, o terceiro caractere do número do chassi identifica a fabricante do ve
 Saiba em que continente o seu carro foi fabricado:
 
 A a H 	África
+
 J a R	Ásia
+
 S a Z	Europa
+
 1 a 5	 América do Norte
+
 6 a 7	 Oceania
+
 8 a 9	América do Sul
 
 Um carro fabricado na Coreia do Sul, por exemplo, tem o chassi iniciado pelas letras K.
