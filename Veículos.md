@@ -40,6 +40,12 @@
 
 > Veículo que anteriormente estava com a situação [VENDIDO](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#vendido), porém foi feita a devolução da venda
 
+Natureza(s) de operação utilizada(s):
+
+[DEVOLUÇÃO DE VENDA DE VEÍCULOS 0KM](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
+[DEVOLUÇÃO DE VENDA DE VEÍCULOS USADOS](https://github.com/NatanaelBatista/mw/wiki/Fiscal#natureza-de-opera%C3%A7%C3%A3o)
+
 ### EM CONSIGNAÇÃO
 
 ### EM DEMONSTRAÇÃO
@@ -51,6 +57,8 @@
 ### EM INDUSTRIALIZAÇÃO
 
 ### IMOBILIZADO
+
+> Veículo na 
 
 ### LOJA (Motocicleta no pátio)
 
@@ -84,7 +92,7 @@
 
 ### VENDIDO
 
-> Veículo que encontrava-se em pátio e foi faturado
+> Veículo que encontrava-se com a situação e foi faturado
 
 Natureza(s) de operação utilizada(s):
 
