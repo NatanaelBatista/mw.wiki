@@ -24,7 +24,7 @@
 
 `Código interno do veículo` Qaulquer código de controle.
 
-`Tipo de carroceria`
+`Tipo de carroceria` Tipo de carroceria do veículo. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Faturamento#tipo-de-carroceria).
 
 `Placa` Placa do veículo.
 
