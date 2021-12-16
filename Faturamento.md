@@ -7,3 +7,10 @@
 ***
 
 # Referências
+
+## Veículo de Tração
+
+[Faturamento > Tabelas > Veículo de Tração](https://microworkcloud.com.br/cloud/#/faturamento/veiculotracao/listar)
+
+> Veículos utilzados para transporte de mercadorias e motocicletas
+
