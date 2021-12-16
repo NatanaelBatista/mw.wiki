@@ -14,6 +14,10 @@
 
 `Data de emissão` Data de emissão do MDF-e.
 
+`Data de início de viagem` Data de início de viagem.
+
+`Tipo do transportador`
+
 ***
 
 # Referências
