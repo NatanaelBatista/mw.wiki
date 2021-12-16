@@ -132,3 +132,83 @@ O ano de fabricação do carro é representado por letras, de A (1980) a Y (2000
 Curiosidade: as letras I, O e Q não são utilizadas no número do Chassi por serem parecidas com os números 1 e 0.
 
 Fonte: [https://autopapo.uol.com.br/noticia/numero-do-chassi-o-que-e-consulta/](https://autopapo.uol.com.br/noticia/numero-do-chassi-o-que-e-consulta/)
+
+***
+
+# MDF-e
+
+Se você trabalha no setor de transportes o conhecimento sobre este documento é obrigatório. Isso porque o não conhecimento sobre esses documentos eletrônicos podem gerar sérias complicações para o seu negócio, seja você transportador ou embarcador.
+
+Hoje em dia, felizmente, o setor de transportes está implementando estratégias tecnológicas que agilizam todos os processos que antes eram feitos manualmente. Uma delas é o MDF-e, que mais adiante vamos explicar tudo o que você precisa saber sobre esse documento fiscal eletrônico tão importante para o segmento logístico.
+
+Vamos lá?
+
+### O que é MDF-e?
+
+MDF-e, ou Manifesto Eletrônico de Documentos Fiscais é um documento emitido e armazenado eletronicamente, para vincular documentos fiscais transportados na carga, como o NF-e (Nota Fiscal Eletrônica) e o CT-e (Conhecimento de Transporte Eletrônico).
+
+Este documento eletrônico veio para substituir o “Manifesto de Carga Modelo 25”, que no caso, era o sistema impresso até então utilizado pelo setor de transportes.
+
+O MDF-e foi instituído no ano de 2010 e passou a ser obrigatório em 2014. Atualmente, é válido em todo o território nacional e de emissão obrigatória sempre que há qualquer transporte de mercadorias para além do município de origem ou entre estados.
+
+Vale frisar que para que sua validade jurídica seja garantida, são necessárias a assinatura digital do emitente e autorização de uso pelo Ambiente Autorizador. Após ter sua validação jurídica, é gerado o documento DAMDFE (Documento Auxiliar do Manifesto de Documentos Fiscais Eletrônicos), que deverá acompanhar a carga até o destino, juntamente com os DACTE dos CT-e e os DANFE das NF-e.
+
+Também é válido destacar que no manifesto de transporte não há aplicação de impostos, porque estas informações já devem estar presentes no documento vinculado ao MDFe, que é o CT-e ou a NF-e.
+
+### Para que serve?
+
+O principal objetivo para a criação do documento fiscal eletrônico MDF-e foi agilizar as atividades através da padronização de todas as informações em um único documento e viabilizar a fiscalização, tornando o processo muito mais simples, prático e rápido.
+
+Além disso, vale destacar algumas outras finalidades do MDF-e, tais como:
+
+Possibilitar maior agilidade ao registro em lote dos documentos fiscais que estão sendo transportados no veículo de carga;
+Identificar o responsável pelo transporte a cada trecho durante o percurso;
+Registrar as alterações/substituições das unidades de transporte ou de carga e seus condutores;
+Registrar o início e fim de cada operação de transporte;
+Permitir o rastreamento da circulação física da carga;
+Facilitar e agilizar o trabalho nos postos de fiscalização.
+Requisitos obrigatórios para a emissão do MDF-e
+Para realizar a emissão do Manifesto Eletrônico de Documentos Fiscais, a SEFAZ (Secretaria de Estado da Fazenda) pede algumas exigências como:
+
+Estar credenciada para a emissão juntamente com a SEFAZ (Secretaria Estadual da Fazenda) de seu estado;
+Ter um Certificado Digital, para garantir a validade jurídica;
+Contar com um acesso à internet para o envio da documentação;
+Adaptar o sistema de faturamento para a emissão do documento fiscal;
+Testar as soluções utilizadas na sua empresa no ambiente de homologação no Ambiente Autorizador do Manifesto Eletrônico.
+Como emitir o MDF-e?
+Antes de qualquer coisa você precisa ter em mãos algumas informações básicas, tais como:
+
+Dados de um CT-e ou de uma NF-e;
+Dados do veículo que irá transportar a carga;
+Informações do motorista;
+A UF (Unidade de Federação) em que será realizado o percurso;
+Dados sobre o seguro;
+Averbação.
+Por isso é tão importante você conhecer todos os documentos fiscais envolvidos no transporte, para que após a liberação da carga não tenha que arcar com prejuízos que poderiam ter sido evitados.
+
+Outra dúvida comum que surge é “Se eu tiver várias entregas para realizar, quantos MDF-e devo emitir?”.
+
+A resposta é que caso você tenha que realizar várias entregas, um MDF-e deve ser emitido para cada UF de descarregamento. Sendo que cada um deles deve conter os dados das mercadorias descarregadas ou entregues no estado.
+
+Importante: é proibido ter mais de um documento fiscal gerado para a mesma UF, ainda que sejam feitas várias entregas no mesmo estado.
+
+Com todas estas informações em mãos, é hora de acessar um software que tenha essa função, aliás o uso da tecnologia, neste caso, se faz quase que obrigatória.
+
+E é exatamente aqui, neste ponto, que várias transportadoras enfrentam problemas, pois as mesmas não contam com ferramentas completas para a auxiliarem na hora da emissão destes documentos. Por isso é indispensável contar um bom software para agilizar essa e outras partes do processo de sua operação, para assim, conseguir obter bons resultados.
+
+### Quem deve emitir o MDF-e?
+
+O Manifesto Eletrônico deve ser emitido pelo contribuinte emitente de CT-e no transporte de carga fracionada, ou seja, sempre que houver mais de um CT-e.
+
+Também está obrigado a emissão do MDF-e, o contribuinte emitente de NF-e no transporte de bem ou mercadoria acobertadas por mais de uma NF-e, realizado em veículo próprio ou arrendado, ou mediante contratação de transportador autônomo de cargas.
+
+O MDF-e também deve ser emitido sempre que haja transbordo, redespacho, subcontratação ou substituição do veículo, do motorista, de contêiner ou inclusão de nova mercadoria ou documento fiscal.
+
+### Conclusão
+Toda transportadora que deseja ter um negócio sustentável deve estar sempre pronta para emitir esse e outros documentos para que não tenha que lidar com prejuízos desnecessários.
+
+Por isso, como transportador, é sua obrigação se informar melhor sobre o MDF-e e investir em ferramentas que tornem esse processo muito mais ágil em seu cotidiano.
+
+Esperamos que tenha gostado deste artigo com tudo o que você precisa saber sobre o Manifesto Eletrônico de Documentos Fiscais e que, de fato, tenha te ajudado a entender um pouco mais sobre ele.
+
+Fonte: [https://www.guep.com.br/mdf-e-o-que-e-para-que-serve-e-como-emitir-o-manifesto-eletronico/](https://www.guep.com.br/mdf-e-o-que-e-para-que-serve-e-como-emitir-o-manifesto-eletronico/)
