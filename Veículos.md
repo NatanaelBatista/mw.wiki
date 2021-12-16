@@ -243,9 +243,9 @@ Desde 1981, código alfanumérico é composto por 17 caracteres
 Os três primeiros caracteres: identificador de fabricante mundial (WMI)
 Os três primeiros caracteres indicam o local de produção de um veículo e qual é a sua fabricante. A primeira letra – ou número – se refere ao continente em que o carro foi produzido. Os números 8 e 9, por exemplo, representam que o automóvel foi produzido na América Latina.
 
-O segundo elemento alfanumérico indica o país de origem, no caso do nosso exemplo, o Brasil, representado pela letra B.
+O segundo elemento alfanumérico indica o país de origem.
 
-Por fim, o terceiro caractere do número do chassi identifica a fabricante do veículo. O W, nesse caso, corresponde à Volkswagen.
+Por fim, o terceiro caractere do número do chassi identifica a fabricante do veículo..
 
 Saiba em que continente o seu carro foi fabricado:
 
