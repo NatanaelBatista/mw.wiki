@@ -29,3 +29,29 @@
 `Placa` Placa do veículo.
 
 `Tara(Kg)` Peso do veículo (vazio).
+
+## Tipo de Carroceria
+
+### ABERTA
+
+> O compartimento externo não é coberto, já que os produtos transportados não exigem uma proteção especial.
+
+### FECHADA/BAÚ
+
+> A carroceria baú é muito conhecida por quem atua no setor de transportes. O compartimento externo é todo fechado, por isso, ela é indicada para o transporte de caixas, embalagens, eletrônicos, paletes, fardos e diversas cargas secas que precisam ser protegidas do sol e calor do ambiente
+
+### GRANELERA
+
+> A graneleira também é conhecida como “grade alta”, ela pode ser utilizada para o transporte de grãos, como milho e soja, além de fertilizantes e adubos. Suas grades mais altas facilitam a acomodação dos itens e garantem um transporte seguro e eficiente
+
+### PORTA CONTAINER
+
+> Utilizado especialmente para transportar contêineres, devido ter encaixes para fixação do container fazendo com que ele seja transportado de forma segura
+
+### SIDER
+
+> A carroceria sider é um modelo de baú lonado. A carga e a descarga dos produtos é feita pela lateral do veículo, o que o torna útil no transporte de cargas de grande volume e, também, quando o cliente não tem docas e precisa descarregar com rapidez. Sua principal aplicação é no deslocamento de cargas paletizadas, como autopeças, alimentos e produtos de limpeza
+
+### NÃO APLICÁVEL
+
+> Veículo não possui carroceria
