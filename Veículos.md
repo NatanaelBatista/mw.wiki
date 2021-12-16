@@ -38,7 +38,7 @@
 
 ### DEVOLVIDO
 
-> Veículo que anteriormente estava com a situação 
+> Veículo que anteriormente estava com a situação [VENDIDO](https://github.com/NatanaelBatista/mw/wiki/Ve%C3%ADculos#vendido), porém foi feita a devolução da venda
 
 ### EM CONSIGNAÇÃO
 
