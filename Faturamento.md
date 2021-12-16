@@ -14,3 +14,18 @@
 
 > Veículos utilzados para transporte de mercadorias e motocicletas
 
+`Código` Código identificador.
+
+`Veículo de Tração`
+
+`RNTRC` Registro Nacional de Transportadores Rodoviários de Carga
+
+`Código de agendamento do porto` Código de agendamento do porto.
+
+`Código interno do veículo` Qaulquer código de controle.
+
+`Tipo de carroceria`
+
+`Placa` Placa do veículo.
+
+`Tara(Kg)` Peso do veículo (vazio).
