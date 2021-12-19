@@ -186,9 +186,7 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 # 2 - Lançamento de Entrada
 [Fiscal > Documento Fiscal de Terceiro > Lançamento de Entrada](https://microworkcloud.com.br/DocumentoEntrada/Index?idRotina=532)
 
-***
-
-## Entrada de XML de Veículos
+## 2.1 - Entrada de XML de Veículos
 
 O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos)
@@ -211,7 +209,7 @@ OBS: _Nessa rotina não é comum ocorrer erros_.
 
 ***
 
-## Entrada de XML de Rack
+## 2.2 -  Entrada de XML de Rack
 
 O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de rack em [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-rack)
@@ -234,7 +232,7 @@ OBS: _Nessa rotina não é comum ocorrer erros_.
 
 ***
 
-## Entrada de XML de Mercadorias para Revenda
+## 2.3 - Entrada de XML de Mercadorias para Revenda
 
 O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em [Integração de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-revenda)
@@ -273,7 +271,7 @@ Para finalizar clique em `Salvar`.
 
 ***
 
-## Entrada de XML de Mercadorias para Consumo
+## 2.4 - Entrada de XML de Mercadorias para Consumo
 
 O XML já deverá estar integrado para que seja possível realizar a entrada.
 Saiba mais sobre integração de XML de veículos em [Integração de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-consumo)
@@ -292,7 +290,7 @@ Para finalizar clique em `Salvar`.
 
 ***
 
-# Natureza de Operação
+# 5 - Natureza de Operação
 
 [Fiscal > Configurações > Natureza de Operação](https://microworkcloud.com.br/NaturezaOperacao/Index?idRotina=914)
 
