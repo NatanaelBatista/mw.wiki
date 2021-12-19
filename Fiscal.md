@@ -57,9 +57,9 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
-## 1.3 - Consulta de XML
+## 1.2 - Consulta de XML
 
-### 1.3.1 - Consultar na SEFAZ
+### 1.2.1 - Consultar na SEFAZ
 
 Selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`.
 
@@ -67,7 +67,7 @@ Use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Selecione os XML's desejados e clique em `Download SEFAZ`. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**.
 
-### 1.3.2 - Consultar pela chave de acesso
+### 1.2.2 - Consultar pela chave de acesso
 
 Após a sua emissão, os XML's tem um delay de aproximadamente 24 horas para estar disponível na consulta à SEFAZ, caso haja urgência na integração e entrada da NF (costuma acontecer quando o financeiro precisa quitar a duplicata gerada na entrada do documento de imediato), o download do XML pode ser feito consultando o XML pela chave de acesso.
 
@@ -83,7 +83,7 @@ Clique em `Salvar`.
 
 O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**.
 
-### 1.3.3 Upload do arquivo XML
+### 1.2.3 Upload do arquivo XML
 
 Se o fornecedor disponibilizar o arquivo XML, poderá ser feito o upload.
 
