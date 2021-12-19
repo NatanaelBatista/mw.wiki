@@ -217,7 +217,7 @@ Fonte: [https://www.guep.com.br/mdf-e-o-que-e-para-que-serve-e-como-emitir-o-man
 
 # Chave de Acesso
 
-### O que é a chave de acesso para NF-e?
+### O que é a chave de acesso de uma NF-e?
 A chave de acesso para nota fiscal eletrônica é uma sequência numérica única que é utilizada para identificar as notas fiscais eletrônicas.
 
 Assim, é possível que existam duas notas com números iguais no arquivo .XML e no Documento Auxiliar da Nota Fiscal eletrônica (Danfe), mas nunca existirão duas chaves de acesso iguais. Portanto, é a chave que vai distinguir uma NF-e de outra.
