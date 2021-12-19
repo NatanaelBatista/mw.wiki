@@ -345,21 +345,21 @@ Refere-se à situação do XML.
 
 > O XML está pronto para ser integrado.
 
-## 99.3 - Origem
+## 99.2 - Origem
 
 > Natureza das mercadorias do XML.
 
 ### 99.2.1 - CONSUMO
 
-> O XML possui algum parâmetro que não está parametrizado no sistema.
+> O XML possui mercadorias destinadas a consumo.
 
 ### 99.2.2 - MERCADORIA/VEÍCULO
 
-> O XML possui algum parâmetro crítico que não está parametrizado no sistema, ou divergência.
+> O XML possui veículo e acessórios.
 
 ### 99.2.3 - MERCADORIAS
 
-> 
+> O XML possui mercadorias destinadas a revenda.
 
 ### 99.2.4 - OUTROS
 
@@ -371,8 +371,6 @@ Refere-se à situação do XML.
 
 ### 99.2.3 - VEÍCULOS
 
-> 
+>  O XML possui veículo.
 
 ### 99.2.3 - INDEFINIDO
-
-> 
