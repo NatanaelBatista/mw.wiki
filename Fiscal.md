@@ -35,6 +35,20 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Download XML Chave` Realiza o download do XML através de sua chave de acesso. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal#consultar-pela-chave-de-acesso).
 
+`Arquivar/Desarquivar` Arquiva os XML's selecionados.
+
+`Emissão inicial` Data de emissão inicial para a consulta.
+
+`Emissão final` Data de emissão final para a consulta.
+
+`Emitente` Fornecedor emitente.
+
+`Documento` Número do documento fiscal.
+
+`Valor total` Valor total do documento.
+
+`Listar Arquivados` Quando selecionado lista os XML's arquivados.
+
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
 ## Consulta de XML
