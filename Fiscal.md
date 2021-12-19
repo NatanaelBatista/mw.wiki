@@ -60,6 +60,8 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
+***
+
 ## 1.2 - Consulta de XML
 
 ### 1.2.1 - Consultar na SEFAZ
@@ -96,6 +98,8 @@ Clique em `Selecionar` e selecione o XML.
 
 O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**.
 
+***
+
 ## 1.3 - Integração de XML de Veículos
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
@@ -106,6 +110,8 @@ Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos 
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que o veículo chegar na concessionária, saiba mais em [Entrada de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#entrada-de-xml-de-ve%C3%ADculos)
 
+***
+
 ## 1.4 - Integração de XML de Rack
 
 _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
@@ -115,6 +121,8 @@ Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxil
 Com os XML's válidos selecionados clique em `Integrar` (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que o rack chegar na concessionária, saiba mais em [Entrada de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal#entrada-de-xml-de-rack)
+
+***
 
 ## 1.5 - Integração de XML de Mercadorias para Revenda
 
@@ -135,6 +143,8 @@ Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxil
 Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-revenda)
+
+***
 
 ## 1.6 - Integração de XML de Mercadorias para consumo
 
@@ -204,6 +214,8 @@ Para finalizar clique em `Salvar`.
 
 OBS: _Nessa rotina não é comum ocorrer erros_.
 
+***
+
 ## 2.2 -  Entrada de XML de Rack
 
 O XML já deverá estar integrado para que seja possível realizar a entrada.
@@ -224,6 +236,8 @@ Em `Observações Fiscais` insira **"Embalagens retornarão ao remetente acobert
 Para finalizar clique em `Salvar`.
 
 OBS: _Nessa rotina não é comum ocorrer erros_.
+
+***
 
 ## 2.3 - Entrada de XML de Mercadorias para Revenda
 
@@ -261,6 +275,8 @@ Em `Tipo de movimento` selecione **3 - COMPRA DE OUTRO FORNECEDOR**.
 Em `Chave de acesso do documento fiscal eletrônico` insira a chave de acesso, ou clique no ícone da lupa e consulte e selecione o XML.
 
 Para finalizar clique em `Salvar`.
+
+***
 
 ## 2.4 - Entrada de XML de Mercadorias para Consumo
 
@@ -344,6 +360,8 @@ Refere-se à situação do XML.
 ### 99.1.3 - VÁLIDO
 
 > O XML está pronto para ser integrado.
+
+***
 
 ## 99.2 - Origem
 
