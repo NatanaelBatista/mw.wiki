@@ -45,6 +45,10 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Documento` Número do documento fiscal.
 
+`Situação` 
+
+`Origem`
+
 `Valor total` Valor total do documento.
 
 `Listar Arquivados` Quando selecionado lista os XML's arquivados.
