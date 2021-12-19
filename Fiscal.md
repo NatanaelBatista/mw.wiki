@@ -51,7 +51,7 @@ Selecione os XML's desejados e clique em `Download SEFAZ`. Após o Download os X
 
 Após a sua emissão, os XML's tem um delay de aproximadamente 24 horas para estar disponível na consulta à SEFAZ, caso haja urgência na integração e entrada da NF (costuma acontecer quando o financeiro precisa quitar a duplicata gerada na entrada do documento de imediato), o download do XML pode ser feito consultando o XML pela chave de acesso.
 
-Saiba mais sobre chave de acesso em [Chave de Acesso](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#chave-de-acesso).
+[Saiba mais sobre chave de Acesso](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#chave-de-acesso).
 
 Clique em `Download XML Chave` na aba **Arquivos XML Disponíveis para Integração**.
 
