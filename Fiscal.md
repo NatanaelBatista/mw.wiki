@@ -23,6 +23,14 @@
 
 `Listar Arquivados` Quando selecionado lista os XML's arquivados.
 
+### Arquivos XML Disponíveis para Integração
+
+A consulta dos documentos fiscais e download dos xmls são realizados diariamente em período noturno, e ficam disponíveis para integração.
+
+Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente da base de dados.
+
+`Upload XML` Realiza o upload de arquivos XML. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#upload-do-arquivo-xml).
+
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
 ## Consulta de XML
