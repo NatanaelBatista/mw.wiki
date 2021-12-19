@@ -344,3 +344,35 @@ Refere-se à situação do XML.
 ### 99.1.3 - VÁLIDO
 
 > O XML está pronto para ser integrado.
+
+## 99.3 - Origem
+
+> Natureza das mercadorias do XML.
+
+### 99.2.1 - CONSUMO
+
+> O XML possui algum parâmetro que não está parametrizado no sistema.
+
+### 99.2.2 - MERCADORIA/VEÍCULO
+
+> O XML possui algum parâmetro crítico que não está parametrizado no sistema, ou divergência.
+
+### 99.2.3 - MERCADORIAS
+
+> 
+
+### 99.2.4 - OUTROS
+
+> 
+
+### 99.2.3 - SERVIÇOS
+
+> 
+
+### 99.2.3 - VEÍCULOS
+
+> 
+
+### 99.2.3 - INDEFINIDO
+
+> 
