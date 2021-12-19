@@ -365,7 +365,7 @@ Refere-se à situação do XML.
 
 ## 99.2 - Origem
 
-> Natureza das mercadorias do XML.
+> Refere-se a natureza ou destinação das mercadorias do XML.
 
 ### 99.2.1 - CONSUMO
 
