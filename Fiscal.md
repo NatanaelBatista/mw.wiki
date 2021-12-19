@@ -83,7 +83,7 @@ Clique em `Salvar`.
 
 O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**.
 
-### 1.2.3 Upload do arquivo XML
+### 1.2.3 - Upload do arquivo XML
 
 Se o fornecedor disponibilizar o arquivo XML, poderá ser feito o upload.
 
