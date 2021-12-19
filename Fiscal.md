@@ -33,7 +33,7 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Atualizar Inconsistências` Atualiza a situação do XML inconsistente após a manutenção de sua inconsistência.
 
-`Download XML Chave`
+`Download XML Chave` Realiza o download do XML através de sau chave de acesso. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal#consultar-pela-chave-de-acesso).
 
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
