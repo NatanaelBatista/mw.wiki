@@ -1,11 +1,11 @@
 # 1 - Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
-## 1.2 - Definição dos Campos
+## 1.1 - Definição dos Campos
 
 `Organização/Grupo/Empresa` Empresas.
 
-### 1.2.3 - Arquivos XML Disponíveis na SEFAZ
+### 1.1.1 - Arquivos XML Disponíveis na SEFAZ
 
 `Consulta SEFAZ` Realiza uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora em cada empresa).
 
@@ -25,7 +25,7 @@
 
 `Listar Arquivados` Quando selecionado lista os XML's arquivados.
 
-### 1.2.4 - Arquivos XML Disponíveis para Integração
+### 1.1.2 - Arquivos XML Disponíveis para Integração
 
 A consulta dos documentos fiscais e download dos xmls são realizados diariamente em período noturno, e ficam disponíveis para integração.
 
