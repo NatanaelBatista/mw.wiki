@@ -2,7 +2,7 @@
 
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
-[ Tutoria YouTube.](https://www.youtube.com/watch?v=nakeB-eu1fE&ab_channel=MicroWorkSoftwares)
+[ Tutorial YouTube](https://www.youtube.com/watch?v=nakeB-eu1fE&ab_channel=MicroWorkSoftwares)
 
 ## 1.1 - Definição dos Campos
 
