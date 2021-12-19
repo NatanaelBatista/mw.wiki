@@ -15,7 +15,7 @@ Selecione os XML's desejados e clique em `Download SEFAZ`. Após o Download os X
 
 ### Consultar pela chave de acesso
 
-_Após a sua emissão, os XML's tem um delay de aproximadamente 24 horas para estar disponível na consulta à SEFAZ, caso haja urgência na integração e entrada da NF (costuma acontecer quando o financeiro precisa quitar a duplicata gerada na entrada do documento de imediato), o download do XML pode ser feito consultando o XML pela chave de acesso._
+Após a sua emissão, os XML's tem um delay de aproximadamente 24 horas para estar disponível na consulta à SEFAZ, caso haja urgência na integração e entrada da NF (costuma acontecer quando o financeiro precisa quitar a duplicata gerada na entrada do documento de imediato), o download do XML pode ser feito consultando o XML pela chave de acesso.
 
 Clique em `Download XML Chave` na aba **Arquivos XML Disponíveis para Integração**.
 
@@ -96,7 +96,7 @@ Mercadorias ST: **CONS.SUBSTITUTO**
 
 Combustível: **CONS.COMBUSTIVEL**
 
-_A mesma nota fiscal pode possuir **Mercadorias Tributadas** e **Mercadorias ST**. No entanto não pode haver na mesma nota fiscal **Mercadorias para Consumo** e **Mercadorias para Revenda**._
+A mesma nota fiscal pode possuir **Mercadorias Tributadas** e **Mercadorias ST**. No entanto não pode haver na mesma nota fiscal **Mercadorias para Consumo** e **Mercadorias para Revenda**.
 
 ### Mercadorias Tributadas
 
@@ -133,8 +133,8 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 
 ## Entrada de XML de Veículos
 
-_O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos)
+O XML já deverá estar integrado para que seja possível realizar a entrada.
+Saiba mais sobre integração de XML de veículos em [Integração de XML de Veículos](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-ve%C3%ADculos)
 
 Selecione a empresa desejada.
 
@@ -156,8 +156,8 @@ OBS: _Nessa rotina não é comum ocorrer erros_.
 
 ## Entrada de XML de Rack
 
-_O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de rack em_ [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-rack)
+O XML já deverá estar integrado para que seja possível realizar a entrada.
+Saiba mais sobre integração de XML de rack em [Integração de XML de Rack](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-rack)
 
 Selecione a empresa desejada.
 
@@ -179,8 +179,8 @@ OBS: _Nessa rotina não é comum ocorrer erros_.
 
 ## Entrada de XML de Mercadorias para Revenda
 
-_O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-revenda)
+O XML já deverá estar integrado para que seja possível realizar a entrada.
+Saiba mais sobre integração de XML de veículos em [Integração de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-revenda)
 
 ### Mercadorias da Fábrica
 
@@ -218,8 +218,8 @@ Para finalizar clique em `Salvar`.
 
 ## Entrada de XML de Mercadorias para Consumo
 
-_O XML já deverá estar integrado para que seja possível realizar a entrada.
-Saiba mais sobre integração de XML de veículos em_ [Integração de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-consumo)
+O XML já deverá estar integrado para que seja possível realizar a entrada.
+Saiba mais sobre integração de XML de veículos em [Integração de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal#integra%C3%A7%C3%A3o-de-xml-de-mercadorias-para-consumo)
 
 Selecione a empresa desejada.
 
@@ -239,7 +239,7 @@ Para finalizar clique em `Salvar`.
 
 [Fiscal > Configurações > Natureza de Operação](https://microworkcloud.com.br/NaturezaOperacao/Index?idRotina=914)
 
-O que é Natureza da Operação? A Natureza da Operação é um campo em que é descrito o que vai ser feito com o produto, ou seja, a operação da nota fiscal. Por exemplo: Se foi feita uma venda de produto, a natureza da operação consequentemente será Venda, já se foi feita devolução de produto, a Natureza será Devolução de Mercadoria.
+> Natureza da Operação é um campo em que é descrito o que vai ser feito com o produto, ou seja, a operação da nota fiscal. Por exemplo: Se foi feita uma venda de produto, a natureza da operação consequentemente será Venda, já se foi feita devolução de produto, a Natureza será Devolução de Mercadoria.
 
 ## COMPRA DE VEÍCULOS 0KM
 
