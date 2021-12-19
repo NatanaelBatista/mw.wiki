@@ -321,3 +321,11 @@ Para finalizar clique em `Salvar`.
 `Calcular Imposto por Dentro`
 
 `Gerar valores referente ao ICMS ST e FCP ST cobrado anteriormente por substituição tributária`
+
+***
+
+# 99 - Referências
+
+## 99.1 - Situação
+
+> Refere-se à situação do XML
