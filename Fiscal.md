@@ -307,13 +307,13 @@ Para finalizar clique em `Salvar`.
 
 ### 3.1.1 - Contribuinte
 
-`Tributação` **VEÍCULOS 0KM - SUBST. TRIB.**
+`Tributação`
 
-`Tipo de Participante` **CONTRIBUINTE** **PRODUTOR RURAL CONTRIBUINTE**.
+`Tipo de Participante`
 
-`Código CST` **60 - ICMS COBRADO ANTERIORMENTE POR ST**.
+`Código CST`
 
-`CFOP` **1403 - COMPRA PARA COMERCIALIZAÇÃO EM OPERAÇÃO COM MERCADORIA SUJEITA AO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA**.
+`CFOP`
 
 `Alíquota do ICMS %`
 
