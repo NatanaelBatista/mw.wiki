@@ -119,9 +119,9 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 
 ***
 
-## Integração de XML de Mercadorias para Revenda
+## 1.5 - Integração de XML de Mercadorias para Revenda
 
-### Mecadorias da Fábrica
+### 1.5.1 - Mecadorias da Fábrica
 
 _Os XML's de mercadorias da fábrica são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DO BRASIL**._
 
@@ -131,7 +131,7 @@ Com os XML's válidos selecionados clique em Integrar (somente XML's válidos po
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-revenda)
 
-### Mercadorias de Fornecedor Terceiro
+### 1.5.2 - Mercadorias de Fornecedor Terceiro
 
 Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxiliar na consulta e seleção dos XML's.
 
@@ -140,7 +140,8 @@ Com os XML's válidos selecionados clique em Integrar (somente XML's válidos po
 Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-revenda)
 
 ***
-## Integração de XML de Mercadorias para consumo
+
+## 1.6 - Integração de XML de Mercadorias para consumo
 
 XML de mercadorias para consumo possuem a `Origem do Documento` **CONSUMO** são categorizadas em **Mercadorias Tributadas**, **Mercadorias ST(Substituição Tributária)** e **Combustível**.
 
@@ -154,7 +155,7 @@ Combustível: **CONS.COMBUSTIVEL**
 
 A mesma nota fiscal pode possuir **Mercadorias Tributadas** e **Mercadorias ST**. No entanto não pode haver na mesma nota fiscal **Mercadorias para Consumo** e **Mercadorias para Revenda**.
 
-### Mercadorias Tributadas
+### 1.6.1 - Mercadorias Tributadas
 
 Na aba Arquivos XML Disponíveis para Integração use os filtros para auxiliar na consulta e seleção dos XML's.
 
@@ -168,7 +169,7 @@ Com os XML's válidos selecionados clique em Integrar (somente XML's válidos po
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-consumo)
 
-### Mercadorias ST
+### 1.6.2 - Mercadorias ST
 
 Na aba Arquivos XML Disponíveis para Integração use os filtros para auxiliar na consulta e seleção dos XML's.
 
@@ -182,7 +183,7 @@ Com os XML's válidos selecionados clique em Integrar (somente XML's válidos po
 
 Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Consumo](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-consumo)
 
-# Lançamento de Entrada
+# 2 - Lançamento de Entrada
 [Fiscal > Documento Fiscal de Terceiro > Lançamento de Entrada](https://microworkcloud.com.br/DocumentoEntrada/Index?idRotina=532)
 
 ***
