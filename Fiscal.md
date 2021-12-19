@@ -52,7 +52,7 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Situação` Situação do XML. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal#991---situa%C3%A7%C3%A3o).
 
-`Origem`
+`Origem` Natureza ou destinação das mercadorias do XML. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal#992---origem).
 
 `Valor total` Valor total do documento.
 
