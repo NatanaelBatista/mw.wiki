@@ -328,4 +328,16 @@ Para finalizar clique em `Salvar`.
 
 ## 99.1 - Situação
 
-> Refere-se à situação do XML
+Refere-se à situação do XML.
+
+### 99.1.1 - INCONSISTÊNCIA
+
+> O XML possui algum parâmetro que não está parametrizado no sistema.
+
+### 99.1.2 - INVÁLIDO
+
+> O XML possui algum parâmetro crítico que não está parametrizado no sistema, ou divergência.
+
+### 99.1.3 - VÁLIDO
+
+> O XML está pronto para ser integrado.
