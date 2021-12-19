@@ -23,3 +23,5 @@ _Texto contendo dicas do autor_
 > Texto com descrição de um conteúdo
 
 `Botão de clique, seleção ou digitação no sistema`
+
+# Arquitetura
