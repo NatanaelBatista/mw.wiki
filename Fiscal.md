@@ -1,4 +1,4 @@
-# Integração de XML
+# 1 - Integração de XML
 [Fiscal > Documento Fiscal de Terceiro > Integração XML](https://microworkcloud.com.br/Integracao/Index?idRotina=105)
 
 `Organização/Grupo/Empresa` Empresas.
@@ -55,9 +55,9 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
-## Consulta de XML
+## 1.2 Consulta de XML
 
-### Consultar na SEFAZ
+### 1.2.1 Consultar na SEFAZ
 
 Selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`.
 
@@ -65,7 +65,7 @@ Use os filtros para auxiliar na consulta e seleção dos XML's.
 
 Selecione os XML's desejados e clique em `Download SEFAZ`. Após o Download os XML's irão para a aba **Arquivos XML Disponíveis para Integração**.
 
-### Consultar pela chave de acesso
+### 1.2.2 Consultar pela chave de acesso
 
 Após a sua emissão, os XML's tem um delay de aproximadamente 24 horas para estar disponível na consulta à SEFAZ, caso haja urgência na integração e entrada da NF (costuma acontecer quando o financeiro precisa quitar a duplicata gerada na entrada do documento de imediato), o download do XML pode ser feito consultando o XML pela chave de acesso.
 
@@ -81,7 +81,7 @@ Clique em `Salvar`.
 
 O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**.
 
-### Upload do arquivo XML
+### 1.2.3 Upload do arquivo XML
 
 Se o fornecedor disponibilizar o arquivo XML, poderá ser feito o upload.
 
@@ -93,7 +93,7 @@ O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**
 
 ***
 
-## Integração de XML de Veículos
+## 1.3 Integração de XML de Veículos
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
 
@@ -105,7 +105,7 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 
 ***
 
-## Integração de XML de Rack
+## 1.4 Integração de XML de Rack
 
 _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
 
