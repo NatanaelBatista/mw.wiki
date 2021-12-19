@@ -3,13 +3,33 @@
 
 `Organização/Grupo/Empresa` Empresas.
 
+### Arquivos XML Disponíveis na SEFAZ
+
+`Consulta SEFAZ` Realiza uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora em cada empresa).
+
+`Download SEFAZ` Realiza o download dos XML's selecionados.
+
+`Arquivar/Desarquivar` Arquiva os XML's selecionados.
+
+`Emissão inicial` Data de emissão inicial para a consulta.
+
+`Emissão final` Data de emissão final para a consulta.
+
+`Emitente` Fornecedor emitente.
+
+`Documento` Número do documento fiscal.
+
+`Valor total` Valor total do documento.
+
+`Listar Arquivados` Quando selecionado lista os XML's arquivados.
+
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
 ## Consulta de XML
 
 ### Consultar na SEFAZ
 
-Selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`, irá ser feita uma consulta no webservice da SEFAZ por novos XML's (uma nova consulta só poderá ser feita após uma hora).
+Selecione a Organização, Grupo ou Empresa desejada, e clique em `Consultar SEFAZ`.
 
 Use os filtros para auxiliar na consulta e seleção dos XML's.
 
