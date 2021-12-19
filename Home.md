@@ -24,4 +24,14 @@ _Texto contendo dicas do autor_
 
 `Botão de clique, seleção ou digitação no sistema`
 
+Lista
+
+* Item 1
+* Item 2
+
+Lista Ordenada
+
+1. Item 1
+2. Item 2
+
 # Arquitetura
