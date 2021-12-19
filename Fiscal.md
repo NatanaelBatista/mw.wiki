@@ -50,7 +50,7 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Documento` Número do documento fiscal.
 
-`Situação` 
+`Situação` Situação do XML. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal#991---situa%C3%A7%C3%A3o).
 
 `Origem`
 
