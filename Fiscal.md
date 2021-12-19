@@ -31,6 +31,10 @@ Atenção! Ao clicar no excluir (X) o arquivo XML será removido permanentemente
 
 `Upload XML` Realiza o upload de arquivos XML. [Saiba mais](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#upload-do-arquivo-xml).
 
+`Atualizar Inconsistências` Atualiza a situação do XML inconsistente após a manutenção de sua inconsistência.
+
+`Download XML Chave`
+
 [Saiba mais sobre o que é um XML](https://github.com/NatanaelBatista/mw/wiki/Refer%C3%AAncias#xml)
 
 ## Consulta de XML
