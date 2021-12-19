@@ -35,3 +35,7 @@ Lista Ordenada
 2. Item 2
 
 # Arquitetura
+
+* O conteúdo das páginas consistem em **definição dos campos, como rezlizar o processo, e referências** (exceto na página de referência).
+* As referências consistem em definições das opções de campos de seleção ou paravras chave.
+* Entre títulos primários ou secundários deverá haver uma linha horizontal.
