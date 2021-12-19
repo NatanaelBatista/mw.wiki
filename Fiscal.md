@@ -95,7 +95,7 @@ O XML ficará disponível na aba **Arquivos XML Disponíveis para Integração**
 
 ***
 
-## 1.4 - Integração de XML de Veículos
+## 1.3 - Integração de XML de Veículos
 
 _Os XML's de veículos são emitidos exclusivamente pelo fornecedor **YAMAHA MOTOR DA AMAZÔNIA**._
 
@@ -107,7 +107,7 @@ Após o integração, a próxima etapa será realizar a entrada do XML assim que
 
 ***
 
-## 1.5 - Integração de XML de Rack
+## 1.4 - Integração de XML de Rack
 
 _Os XML's de Rack são emitidos exclusivamente pelo fornecedor **FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA RAPIDAO COMETA SA**._
 
