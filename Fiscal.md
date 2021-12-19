@@ -73,7 +73,7 @@ Na aba **Arquivos XML Disponíveis para Integração** use os filtros para auxil
 
 Com os XML's válidos selecionados clique em Integrar (somente XML's válidos podem ser integrados, caso haja algum XML não válido selecionado o sistema irá retornar um ero).
 
-Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal/_edit#entrada-de-xml-de-mercadorias-para-revenda)
+Após o integração, a próxima etapa será realizar a entrada do XML assim que as mercadorias chegarem na concessionária, saiba mais em [Entrada de XML de Mercadorias para Revenda](https://github.com/NatanaelBatista/mw/wiki/Fiscal/#entrada-de-xml-de-mercadorias-para-revenda)
 
 ### Mercadorias de Fornecedor Terceiro
 
